@@ -12,12 +12,12 @@ I completed this course and earned a certificate of accomplishment:
 
 | Notebook | Topics Covered |
 |---|---|
-| [`ModelPromptParser.ipynb`](./ModelPromptParser.ipynb) | Direct OpenAI API calls, LangChain prompt templates, models, and output parsers |
-| [`Memory.ipynb`](./Memory.ipynb) | `ConversationBufferMemory`, `ConversationBufferWindowMemory`, `ConversationTokenBufferMemory`, `ConversationSummaryMemory` |
-| [`Chains.ipynb`](./Chains.ipynb) | `LLMChain`, `SimpleSequentialChain`, `SequentialChain`, Router Chains |
-| [`QnA.ipynb`](./QnA.ipynb) | Question answering over documents using embeddings and vector stores |
-| [`Evaluation.ipynb`](./Evaluation.ipynb) | Example generation, manual evaluation/debugging, LLM-assisted evaluation |
-| [`Agents.ipynb`](./Agents.ipynb) | Built-in tools (DuckDuckGo, Wikipedia), defining custom tools |
+| ModelPromptParser.ipynb | Direct OpenAI API calls, LangChain prompt templates, models, and output parsers |
+| Memory.ipynb | `ConversationBufferMemory`, `ConversationBufferWindowMemory`, `ConversationTokenBufferMemory`, `ConversationSummaryMemory` |
+| Chains.ipynb | `LLMChain`, `SimpleSequentialChain`, `SequentialChain`, Router Chains |
+| QnA.ipynb | Question answering over documents using embeddings and vector stores |
+| Evaluation.ipynb | Example generation, manual evaluation/debugging, LLM-assisted evaluation |
+| Agents.ipynb | Built-in tools (DuckDuckGo, Wikipedia), defining custom tools |
 
 ### Data Files
 
